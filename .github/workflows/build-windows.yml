@@ -17,7 +17,7 @@ jobs:
       - run: npm ci --ignore-scripts
       - run: node scripts/assets.js
       - run: npm run dist -- --win --x64 --publish never
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: Opensky-PutraCodeAI-Windows
           path: dist/*.exe
